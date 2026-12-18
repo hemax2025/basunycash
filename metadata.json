@@ -1,0 +1,6 @@
+{
+  "name": "Payment Tracker",
+  "description": "Smart Egyptian payment notification tracker for Vodafone Cash, NBE PhoneCash, and InstaPay with offline-first Room storage and Supabase sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

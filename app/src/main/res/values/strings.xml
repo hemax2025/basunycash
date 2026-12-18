@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Payment Tracker</string>
+    <string name="app_name_ar">متتبع المدفوعات</string>
+    <string name="fgs_channel_name">خدمة رصد المدفوعات</string>
+    <string name="fgs_channel_desc">إشعار دائم لضمان استمرار قراءة إشعارات الدفع والسحب في الخلفية</string>
+    <string name="fgs_notification_title">متتبع المدفوعات يعمل الآن</string>
+    <string name="fgs_notification_body">يتم رصد ومزامنة إشعارات المحافظ والبنوك تلقائياً</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_money">الأموال</string>
+    <string name="nav_devices">الأجهزة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="currency_egp">ج.م</string>
+    <string name="cd_vault_banner">خلفية لوحة متابعة المدفوعات</string>
+    <string name="cd_direction_in">عملية استلام واردة</string>
+    <string name="cd_direction_out">عملية سحب أو تحويل صادرة</string>
+</resources>
